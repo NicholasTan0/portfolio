@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Outfit:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Sixtyfour&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&display=swap');
+
+@import "tailwindcss";
+
+@theme{
+    --font-sans: 'Nunito Sans', sans-serif;
+    --font-mono: 'Source Code Pro', monospace;
+    --font-display: 'Google Sans Flex', sans-serif;
+
+    --color-primary: #e3e2de;
+    --color-lighter: #efefe9;
+    --color-lighter2: #f7f7f4;
+}
+
+html {
+  scrollbar-gutter: stable both-edges;
+}
+
+body {
+  @apply bg-primary;
+}
+
+option {
+  @apply px-2 py-1;
+}
+
+option, optgroup {
+  @apply bg-lighter2;
+}
+
+option::checkmark {
+  content: ">";
+  font-weight: bold;
+}
+
+option:hover {
+  @apply bg-blue-500 text-lighter2;
+}
+
+select {
+  appearance: base-select;
+  @apply scrollbar-thumb-neutral-400 scrollbar-track-lighter2 scrollbar-thin;
+}
+
+::picker(select) {
+  appearance: base-select;
+}
+
+select::picker-icon {
+  content: "˅";
+  font-weight: bold;
+  transform: translateY(18%);
+}
+
+select:open::picker-icon {
+  rotate: -180deg;
+}
+
+optgroup {
+  font-weight: bold;
+  cursor: default;
+}
+
+optgroup option{
+  cursor: pointer;
+}
+
+
+
